@@ -1,4 +1,4 @@
 :HL["/MAKMANamir/_next/static/chunks/2o5evc754r0ba.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"CcGt6UFWMRy5EyXy5mtIi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"wHCvZXV_4e8hG5c4P688E","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -2,13 +2,13 @@
 4:"/MAKMANamir/_next/static/chunks/3qfy96eoyh-ek.js"
 5:I[39756,["$4"],"default"]
 6:I[37457,["$4"],"default"]
-d:"/MAKMANamir/_next/static/chunks/3awocrz9dlgd-.js"
-e:"/MAKMANamir/_next/static/chunks/25_9lsw9rc8_k.js"
-f:"/MAKMANamir/_next/static/chunks/0_40-ccwkw3-6.js"
-10:I[76859,["$d","$e","$f"],"VisualBlock"]
-11:I[48089,["$d","$e","$f"],"default"]
-12:I[75776,["$d","$e","$f"],"MotionImage"]
-13:I[23459,["$d","$e","$f"],"VisualText"]
+d:"/MAKMANamir/_next/static/chunks/2rfdd8fsd16-n.js"
+e:"/MAKMANamir/_next/static/chunks/10st5ec35ouq3.js"
+f:"/MAKMANamir/_next/static/chunks/2evubsyc_dcco.js"
+10:I[4078,["$d","$e","$f"],"VisualBlock"]
+11:I[29498,["$d","$e","$f"],"default"]
+12:I[37969,["$d","$e","$f"],"MotionImage"]
+13:I[8903,["$d","$e","$f"],"VisualText"]
 1b:"ViewportBoundary"
 1c:I[97367,["$4"],"$1b"]
 1d:"MetadataBoundary"
@@ -21,9 +21,9 @@ c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[[["$"
 a:[["children",{"s":{"n":"slug","t":"d","k":"yaldafull","s":[]},"h":96,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
 2:[["children",{"s":"artwork","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":48,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"YALDA ISHA · MAKMAN@ -  Amir Reuven "}],["$","meta","1",{"name":"description","content":"2026 · Acrylic and oil pastel on canvas · 70 × 150 cm"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://amirreu44.github.io/MAKMANamir/en/artwork/yaldafull/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://amirreu44.github.io/MAKMANamir/en/artwork/yaldafull/"}],["$","meta","5",{"property":"og:title","content":"YALDA ISHA"}],["$","meta","6",{"property":"og:description","content":"2026 · Acrylic and oil pastel on canvas · 70 × 150 cm"}],["$","meta","7",{"property":"og:url","content":"https://amirreu44.github.io/MAKMANamir/en/artwork/yaldafull/"}],["$","meta","8",{"property":"og:locale","content":"en"}],["$","meta","9",{"property":"og:image","content":"https://amirreu44.github.io/MAKMANamir/media/artworks/yalda2.png"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"YALDA ISHA"}],["$","meta","13",{"name":"twitter:description","content":"2026 · Acrylic and oil pastel on canvas · 70 × 150 cm"}],["$","meta","14",{"name":"twitter:image","content":"https://amirreu44.github.io/MAKMANamir/media/artworks/yalda2.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"7EbQFCp5_xIUCPGcXB-2f"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"YALDA ISHA · MAKMAN@ -  Amir Reuven "}],["$","meta","1",{"name":"description","content":"2026 · Acrylic and oil pastel on canvas · 70 × 150 cm"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://amirreu44.github.io/MAKMANamir/en/artwork/yaldafull/"}],["$","link","4",{"rel":"alternate","hrefLang":"en","href":"https://amirreu44.github.io/MAKMANamir/en/artwork/yaldafull/"}],["$","meta","5",{"property":"og:title","content":"YALDA ISHA"}],["$","meta","6",{"property":"og:description","content":"2026 · Acrylic and oil pastel on canvas · 70 × 150 cm"}],["$","meta","7",{"property":"og:url","content":"https://amirreu44.github.io/MAKMANamir/en/artwork/yaldafull/"}],["$","meta","8",{"property":"og:locale","content":"en"}],["$","meta","9",{"property":"og:image","content":"https://amirreu44.github.io/MAKMANamir/media/artworks/yalda2.png"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"YALDA ISHA"}],["$","meta","13",{"name":"twitter:description","content":"2026 · Acrylic and oil pastel on canvas · 70 × 150 cm"}],["$","meta","14",{"name":"twitter:image","content":"https://amirreu44.github.io/MAKMANamir/media/artworks/yalda2.png"}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$9"}},"a":"$@21","u":"$@22","b":"MhpS7QMGRjFJ4BuqnoSYs"}
 23:"ArtworkNavigation"
-24:I[87650,["$d","$e","$f"],"$23"]
+24:I[8162,["$d","$e","$f"],"$23"]
 25:I[97367,["$4"],"OutletBoundary"]
 14:["$","$L11",null,{"href":"/en/artwork/mak-2026-024/","children":["$","$L13",null,{"id":"artwork.yaldafull.component.mak-2026-024","label":"Artwork component link","role":"navigation","children":"Yalda2 · Body"}]}]
 15:["$","li","mak-2026-025",{"children":["$","$L11",null,{"href":"/en/artwork/mak-2026-025/","children":["$","$L13",null,{"id":"artwork.yaldafull.component.mak-2026-025","label":"Artwork component link","role":"navigation","children":"Yalda3 · Shoes"}]}]}]
